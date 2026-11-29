@@ -1,6 +1,5 @@
 ### Связаться со мной/ Hit me:
-[<img alt="MikRad | Gmail" src="https://img.shields.io/badge/gmail-E4405F.svg?&style=for-the-badge&logo=Gmail&logoColor=white" />][mail]
-
+### My mail : mik.radzionau@gmail.com
 ### My leetcode
 [<img alt="MikRad | Leetcode" src="https://img.shields.io/badge/leetcode-E4405F.svg?&style=for-the-badge&logo=Leetcode&logoColor=white" />][leetcode]
 ### My replit
@@ -9,4 +8,4 @@
 
 [leetcode]:https://leetcode.com/MikitaRadzionau/
 [replit]:https://replit.com/repls
-[mail]:https://mail.google.com/mail/u/0/#inbox
+
