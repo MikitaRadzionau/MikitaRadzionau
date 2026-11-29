@@ -4,7 +4,7 @@
 ### My leetcode
 [<img alt="MikRad | Leetcode" src="https://img.shields.io/badge/leetcode-E4405F.svg?&style=for-the-badge&logo=Leetcode&logoColor=white" />][leetcode]
 ### My replit
-[<img alt="MikRad | Leetcode" src="https://img.shields.io/badge/replit-E4405F.svg?&style=for-the-badge&logo=Replit&logoColor=white" />][replit]
+[<img alt="MikRad | Leetcode" src="https://replit.com/repls" />][replit]
 
 
 [leetcode]:https://leetcode.com/MikitaRadzionau/
