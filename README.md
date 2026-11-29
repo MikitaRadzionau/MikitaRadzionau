@@ -1,4 +1,4 @@
-### Связаться со мной/ Hit me:
+Hit me:
 ### My mail : mik.radzionau@gmail.com
 [<img alt="MikRad | Leetcode" src="https://img.shields.io/badge/leetcode-E4405F.svg?&style=for-the-badge&logo=Leetcode&logoColor=white" />][leetcode]
 [<img alt="MikRad | Replit" src="https://img.shields.io/badge/replit-E4405F.svg?&style=for-the-badge&logo=Replit&logoColor=white" />][replit]
